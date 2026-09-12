@@ -1,0 +1,19 @@
+# edtech-course-receipt-service-receipt-edtech-go-m
+
+> Single-binary Go service that emails course receipts, computes learner deadlines, and records educator delivery data.
+
+## What this repository proves
+
+User outcome: A provider-neutral course deadline and delivery-record workflow with a focused HTTP boundary.
+Use case: course-receipt-email
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `/v1/email/send`
+
+Infrai capabilities used: email.send
+Runnable entry points: `cmd/receipt-service/main.go`
+Verification sources: `receipt_sender_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
